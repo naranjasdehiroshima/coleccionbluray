@@ -1,5 +1,5 @@
 {
- "fecha": 1798065606276,
+ "fecha": 1798065782188,
  "tm": {
   "an-american-in-paris": {
    "id": 2769,
@@ -674,8 +674,7 @@
    "id": 44967,
    "img": "/qsULy0fRUwqvrX4JJhGrqKXpeNa.jpg",
    "tr": "3UQMg3saU4Q",
-   "min": 89,
-   "rev": 1
+   "min": 89
   },
   "summer-rain": {
    "id": 51676,
@@ -768,8 +767,7 @@
   "the-who-kilburn-1977": {
    "id": 31968,
    "img": "/VrXcntukQfK0MDzaGcDXyHRPa7.jpg",
-   "min": 63,
-   "rev": 1
+   "min": 63
   },
   "el": {
    "id": 43344,
@@ -781,10 +779,19 @@
    "id": 34759,
    "img": "/nkUAK9flPOJS3r8Ilwp268N1g4X.jpg",
    "tr": "rdTlHwyZKL4",
-   "min": 90,
-   "rev": 1
+   "min": 90
   }
  },
- "mio": {},
+ "mio": {
+  "strike": {
+   "tid": "44967"
+  },
+  "the-who-kilburn-1977": {
+   "tid": "31968"
+  },
+  "ziggy-stardust-and-the-spiders-from-mars": {
+   "tid": "34759"
+  }
+ },
  "car": {}
 }
